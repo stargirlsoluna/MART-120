@@ -1,0 +1,455 @@
+html
+{
+    min-height: 100%;
+}
+
+
+
+body
+{
+    background-color: #050508;
+
+    color: #aaa8af;
+
+    font-family: "Courier New", Courier, monospace;
+
+    font-size: 13px;
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            rgba(255,255,255,0.012),
+            rgba(255,255,255,0.012) 1px,
+            transparent 1px,
+            transparent 3px
+        );
+}
+
+
+
+.page
+{
+    width: 690px;
+    max-width: 85%;
+
+    margin: 45px auto;
+
+    padding: 25px;
+
+    background-color: #09090d;
+
+    border-top: 1px solid #35323a;
+    border-left: 1px solid #25232a;
+    border-right: 1px solid #17161b;
+    border-bottom: 1px solid #17161b;
+
+    box-shadow:
+        0 0 60px rgba(0,0,0,0.9);
+}
+
+
+
+.gamePage
+{
+    width: 820px;
+    max-width: 95%;
+
+    margin: 40px auto;
+
+    text-align: center;
+
+    color: #aaa8af;
+}
+
+
+
+h1
+{
+    margin-top: 8px;
+    margin-bottom: 5px;
+
+    color: #b6b0bd;
+
+    font-size: 25px;
+    font-weight: normal;
+
+    letter-spacing: 7px;
+}
+
+
+
+h2
+{
+    color: #96909e;
+
+    font-size: 15px;
+
+    font-weight: normal;
+}
+
+
+
+p
+{
+    line-height: 1.5;
+}
+
+
+
+a
+{
+    color: #7182ad;
+
+    text-decoration: underline;
+}
+
+
+
+a:visited
+{
+    color: #756d91;
+}
+
+
+
+a:hover
+{
+    color: #c5c2ca;
+
+    background-color: #14131a;
+}
+
+
+
+hr
+{
+    border: 0;
+
+    border-top: 1px dotted #37343d;
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+
+.smallText
+{
+    color: #66636d;
+
+    font-size: 11px;
+}
+
+
+
+.pathText
+{
+    color: #4c505f;
+
+    font-size: 11px;
+
+    margin-bottom: 5px;
+}
+
+
+
+.footerText
+{
+    margin-top: 35px;
+
+    color: #45434c;
+
+    font-size: 10px;
+}
+
+
+
+.directory
+{
+    margin-top: 35px;
+    margin-bottom: 35px;
+
+    padding: 12px;
+
+    border: 1px dotted #333039;
+
+    background-color: #07070a;
+}
+
+
+
+.directory p
+{
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+
+
+
+.fileDate
+{
+    display: inline-block;
+
+    width: 120px;
+
+    color: #4f4d56;
+}
+
+
+
+.archiveBox
+{
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border: 1px dotted #34313a;
+
+    background-color: #07070a;
+}
+
+
+
+.archiveBox:hover
+{
+    border-color: #4b4753;
+}
+
+
+
+.fileHeader
+{
+    margin-top: 0;
+
+    color: #aaa5b1;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+
+
+.deadLink
+{
+    color: #44424a;
+
+    text-decoration: line-through;
+}
+
+
+
+.redacted
+{
+    color: #75717a;
+
+    letter-spacing: -1px;
+}
+
+
+
+.hiddenFile
+{
+    display: none;
+}
+
+
+
+.recoveredImage
+{
+    width: 300px;
+    max-width: 75%;
+
+    height: auto;
+
+    display: block;
+
+    margin: auto;
+
+    border: 1px solid #242229;
+
+    filter:
+        contrast(1.08)
+        brightness(0.88);
+}
+
+
+
+.tapeImage
+{
+    width: 340px;
+    max-width: 80%;
+
+    height: auto;
+
+    display: block;
+
+    margin: auto;
+
+    cursor: crosshair;
+
+    border: 1px solid #242229;
+
+    filter:
+        contrast(1.05)
+        brightness(0.8);
+}
+
+
+
+.tapeImage:hover
+{
+    filter:
+        contrast(1.15)
+        brightness(0.9);
+}
+
+
+
+.tapeSelected
+{
+    border: 1px dotted #68616e;
+
+    filter:
+        contrast(1.2)
+        brightness(0.72);
+}
+
+
+
+.transcript
+{
+    margin-top: 30px;
+
+    padding: 20px;
+
+    background-color: #060609;
+
+    border: 1px dotted #35323c;
+
+    text-align: left;
+}
+
+
+
+.transcript p
+{
+    margin-top: 13px;
+    margin-bottom: 13px;
+}
+
+
+
+.transcriptNote
+{
+    color: #5c5962;
+
+    font-size: 11px;
+}
+
+
+
+/* visible censor bars */
+.blackRedaction
+{
+    background-color: #29262e;
+
+    color: #29262e;
+
+    padding-left: 5px;
+    padding-right: 5px;
+
+    border: 1px solid #3d3943;
+
+    box-shadow:
+        inset 0 0 7px rgba(0,0,0,0.65);
+
+    user-select: none;
+}
+
+
+
+.corruptText
+{
+    color: #77717d;
+
+    letter-spacing: 2px;
+
+    text-shadow:
+        2px 0 #302937,
+        -2px 0 #202934;
+}
+
+
+
+.noteText
+{
+    padding: 18px;
+
+    background-color: #07070a;
+
+    border-left: 1px solid #302d35;
+}
+
+
+
+.noteText p
+{
+    margin-top: 17px;
+    margin-bottom: 17px;
+}
+
+
+
+.ownerNote
+{
+    color: #737079;
+
+    font-size: 11px;
+
+    font-style: italic;
+}
+
+
+
+.imagePlaceholder
+{
+    width: 400px;
+    max-width: 90%;
+
+    height: 220px;
+
+    background-color: #08080b;
+
+    border: 1px dotted #3a3740;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #56525c;
+
+    font-size: 11px;
+}
+
+
+
+::selection
+{
+    background-color: #4a4554;
+
+    color: #e2dfe5;
+}
+
+
+
+/* keep transcript hidden until JavaScript unlocks it */
+.transcript.hiddenTranscript
+{
+    display: none;
+}

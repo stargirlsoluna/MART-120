@@ -50,6 +50,7 @@ function draw()
     createExit();
 
     createPlayer();
+    movePlayer();
 
     createObstacles();
     moveObstacleOne();
@@ -80,38 +81,28 @@ function createPlayer()
 function movePlayer()
 {
     // W
-    if(key == 'w' || key == 'W')
+    if(keyIsDown('KeyW'))
     {
-        playerY -= 10;
+        playerY -= 5;
     }
 
     // S
-    else if(key == 's' || key == 'S')
+    if(keyIsDown('KeyS'))
     {
-        playerY += 10;
+        playerY += 5;
     }
 
     // A
-    else if(key == 'a' || key == 'A')
+    if(keyIsDown('KeyA'))
     {
-        playerX -= 10;
+        playerX -= 5;
     }
 
     // D
-    else if(key == 'd' || key == 'D')
+    if(keyIsDown('KeyD'))
     {
-        playerX += 10;
+        playerX += 5;
     }
-}
-
-
-
-// keyboard
-function keyPressed()
-{
-    movePlayer();
-
-    return false;
 }
 
 

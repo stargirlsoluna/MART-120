@@ -1,0 +1,352 @@
+<html>
+
+<head>
+
+    <title>Index of /vespermere/archive/</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <div class="page">
+
+        <p class="pathText">
+            /mirror03/vespermere/archive/
+        </p>
+
+
+        <h1>INDEX</h1>
+
+
+        <p class="smallText">
+            DIRECTORY TABLE // PARTIAL
+        </p>
+
+
+        <hr>
+
+
+        <p class="smallText">
+            4 entries referenced in original table.
+        </p>
+
+        <p class="smallText">
+            recovered sectors are written here automatically.
+        </p>
+
+        <p class="smallText">
+            modified dates cannot be trusted.
+        </p>
+
+
+
+        <div
+            id="emptyArchive"
+            class="archiveBox">
+
+            <p>
+                no readable files.
+            </p>
+
+            <p class="smallText">
+                FIELD_17 still contains recoverable sectors.
+            </p>
+
+        </div>
+
+
+
+        <div
+            id="photoFile"
+            class="archiveBox hiddenFile">
+
+            <p class="fileHeader">
+                IMG_1010
+            </p>
+
+            <p class="smallText">
+                TYPE: IMAGE/JPEG
+            </p>
+
+            <p class="smallText">
+                SOURCE: [UNKNOWN]
+            </p>
+
+            <p class="smallText">
+                CHECKSUM: MISMATCH
+            </p>
+
+            <p class="smallText">
+                this file was not listed in the first copy.
+            </p>
+
+
+            <a
+                id="photoLink"
+                href="photo.html">
+
+                [OPEN]
+
+            </a>
+
+        </div>
+
+
+
+        <div
+            id="tapeFile"
+            class="archiveBox hiddenFile">
+
+            <p class="fileHeader">
+                733-843-96753
+            </p>
+
+            <p class="smallText">
+                TYPE: ANALOG TRANSFER
+            </p>
+
+            <p class="smallText">
+                SOURCE:
+                <span class="redacted">
+                    ███████████
+                </span>
+            </p>
+
+            <p class="smallText">
+                LENGTH: 03:41
+            </p>
+
+            <p class="smallText">
+                two index points detected.
+            </p>
+
+
+            <a
+                id="tapeLink"
+                href="tape.html">
+
+                [OPEN]
+
+            </a>
+
+        </div>
+
+
+
+        <div
+            id="entryFile"
+            class="archiveBox hiddenFile">
+
+            <p class="fileHeader">
+                NOTE_4B
+            </p>
+
+            <p class="smallText">
+                TYPE: TEXT/PLAIN
+            </p>
+
+            <p class="smallText">
+                AUTHOR: [UNRESOLVED]
+            </p>
+
+            <p class="smallText">
+                MODIFIED:
+                <span class="redacted">
+                    ██/██/████
+                </span>
+            </p>
+
+            <p class="smallText">
+                blocks removed before transfer.
+            </p>
+
+
+            <a
+                id="entryLink"
+                href="note.html">
+
+                [OPEN]
+
+            </a>
+
+        </div>
+
+
+
+        <div class="archiveBox">
+
+            <p class="fileHeader">
+                FIELD_17
+            </p>
+
+            <p class="smallText">
+                TYPE: RECOVERED COORDINATE SET
+            </p>
+
+            <p class="smallText">
+                RENDER STATUS: PARTIAL
+            </p>
+
+            <p class="smallText">
+                frame count differs between copies.
+            </p>
+
+
+            <a
+                id="fieldLink"
+                href="game.html">
+
+                [OPEN]
+
+            </a>
+
+        </div>
+
+
+
+        <hr>
+
+
+        <p class="smallText">
+            note from mirror owner:
+        </p>
+
+        <p class="ownerNote">
+            I stopped comparing timestamps.
+        </p>
+
+        <p class="ownerNote">
+            files keep reporting dates later than the last sync.
+        </p>
+
+
+        <br>
+
+
+        <a
+            id="homeLink"
+            href="index.html">
+
+            ../
+
+        </a>
+
+
+        <p class="footerText">
+            index rebuilt from damaged table // mirror03
+        </p>
+
+    </div>
+
+
+
+    <script>
+
+        var pageInformation =
+            window.location.search;
+
+
+        var recoveredFiles = 0;
+
+
+
+        if(
+            pageInformation.includes(
+                "photo=1"
+            )
+        )
+        {
+            document.getElementById(
+                "photoFile"
+            ).style.display = "block";
+
+            recoveredFiles++;
+        }
+
+
+
+        if(
+            pageInformation.includes(
+                "tape=1"
+            )
+        )
+        {
+            document.getElementById(
+                "tapeFile"
+            ).style.display = "block";
+
+            recoveredFiles++;
+        }
+
+
+
+        if(
+            pageInformation.includes(
+                "entry=1"
+            )
+        )
+        {
+            document.getElementById(
+                "entryFile"
+            ).style.display = "block";
+
+            recoveredFiles++;
+        }
+
+
+
+        if(recoveredFiles > 0)
+        {
+            document.getElementById(
+                "emptyArchive"
+            ).style.display = "none";
+        }
+
+
+
+        document.getElementById(
+            "fieldLink"
+        ).href =
+            "game.html" +
+            pageInformation;
+
+
+
+        document.getElementById(
+            "homeLink"
+        ).href =
+            "index.html" +
+            pageInformation;
+
+
+
+        document.getElementById(
+            "photoLink"
+        ).href =
+            "photo.html" +
+            pageInformation;
+
+
+
+        document.getElementById(
+            "tapeLink"
+        ).href =
+            "tape.html" +
+            pageInformation;
+
+
+
+        document.getElementById(
+            "entryLink"
+        ).href =
+            "note.html" +
+            pageInformation;
+
+    </script>
+
+</body>
+
+</html>
