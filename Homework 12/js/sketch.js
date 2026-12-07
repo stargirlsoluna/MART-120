@@ -78,6 +78,7 @@ function createPlayer()
 
 
 // move player
+// revised for continuous WASD movement
 function movePlayer()
 {
     // W
